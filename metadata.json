@@ -1,0 +1,6 @@
+{
+  "name": "Book Tracker",
+  "description": "A beautiful personal book tracker to replace your reading spreadsheet, with reading goals, library progress, and Google Sheets CSV sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
